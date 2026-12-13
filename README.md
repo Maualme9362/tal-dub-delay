@@ -66,3 +66,4 @@ The internal filter darkens each pass by design. Open the Filter knob to keep th
 Tal Dub Delay is a Windows plugin name referenced here for identification. All trademarks belong to their respective owners. Availability and behavior may change with plugin versions.
 
 <!-- m:896d261799 -->
+
